@@ -115,6 +115,13 @@ tests/                       Automated tests (pytest)
 - Add calls from more than one rater and report how often the humans agree with each other.
 - Report disagreements by call type, not only by category.
 
+## Related projects
+
+This project scores how well a call was *handled*. These two use what *happened* on a call (answered, how long, booked) to score the lead:
+
+- [lead-scoring-pipeline](https://github.com/TinaIvy/lead-scoring-pipeline): scores leads from calls, appointments and payments and prepares offline conversions for an ad platform.
+- [kafka-lead-scoring](https://github.com/TinaIvy/kafka-lead-scoring): a real-time version built on Apache Kafka, where each call updates the lead's score as it arrives.
+
 ## License
 
 MIT
